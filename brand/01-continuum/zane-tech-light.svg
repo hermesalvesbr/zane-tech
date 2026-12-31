@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 171" width="444" height="171" role="img" aria-label="ZANE TECH — Continuum">
+  <title>ZANE TECH — Continuum</title>
+  <g transform="translate(24, 18)">
+        
+        <path d="M 16 18 H 74 C 84 18 86 22 79 29 L 25 75 C 18 81 20 82 30 82 H 104 C 111 82 114 79 118 72 L 142 23 C 145 17 151 17 154 23 L 178 72 C 182 79 185 82 192 82 H 208 C 214 82 216 79 216 72 V 26 C 216 17 221 16 227 23 L 273 77 C 279 84 284 83 284 74 V 18" fill="none" stroke="#090A0D" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- E: Three parallel signal bus bars + active center orange emitter -->
+        <line x1="316" y1="18" x2="384" y2="18" stroke="#090A0D" stroke-width="12.5" stroke-linecap="round"/>
+        <line x1="316" y1="50" x2="361" y2="50" stroke="#D9380A" stroke-width="12.5" stroke-linecap="round"/>
+        <circle cx="382" cy="50" r="6.4" fill="#D9380A"/>
+        <line x1="316" y1="82" x2="384" y2="82" stroke="#090A0D" stroke-width="12.5" stroke-linecap="round"/>
+      </g>
+    <line x1="38" y1="128.0" x2="311.3" y2="128.0" stroke="#090A0D" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M7.11 15.71L4.73 15.71L4.73 2.46L0 2.46L0 0.31L11.84 0.31L11.84 2.46L7.11 2.46L7.11 15.71M32.80 15.71L22.99 15.71L22.99 0.31L32.69 0.31L32.69 2.46L25.37 2.46L25.37 6.89L32.08 6.89L32.08 9.04L25.37 9.04L25.37 13.55L32.80 13.55L32.80 15.71M50.01 16.02Q47.19 16.02 45.54 14.42Q43.89 12.83 43.89 9.81L43.89 6.20Q43.89 3.19 45.54 1.59Q47.19 0 50.01 0Q52.78 0 54.29 1.54Q55.80 3.08 55.80 5.74L55.80 5.87L53.44 5.87L53.44 5.68Q53.44 4.11 52.60 3.12Q51.75 2.13 50.01 2.13Q48.25 2.13 47.26 3.20Q46.27 4.27 46.27 6.16L46.27 9.86Q46.27 11.73 47.26 12.80Q48.25 13.88 50.01 13.88Q51.75 13.88 52.60 12.88Q53.44 11.88 53.44 10.34L53.44 9.97L55.80 9.97L55.80 10.27Q55.80 12.94 54.29 14.48Q52.78 16.02 50.01 16.02M69.81 15.71L67.44 15.71L67.44 0.31L69.81 0.31L69.81 6.91L76.28 6.91L76.28 0.31L78.66 0.31L78.66 15.71L76.28 15.71L76.28 9.06L69.81 9.06" transform="translate(329.34, 120.00)" fill="#4E5563"/>
+</svg>

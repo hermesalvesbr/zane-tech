@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 136" width="430" height="136" role="img" aria-label="ZANE — Tessera Lock">
+  <title>ZANE — Tessera Lock</title>
+  <g transform="translate(24, 18)">
+        <g stroke="#A3E600" stroke-opacity="0.32" stroke-width="0.8" fill="none">
+            <line x1="88" y1="86" x2="124" y2="14"/>
+            <line x1="142" y1="14" x2="178" y2="86"/>
+            <line x1="78" y1="86" x2="114" y2="14" stroke-dasharray="2 3"/>
+            <line x1="152" y1="14" x2="188" y2="86" stroke-dasharray="2 3"/>
+            <line x1="10" y1="14" x2="380" y2="14" stroke-dasharray="2 3"/>
+            <line x1="10" y1="86" x2="380" y2="86" stroke-dasharray="2 3"/>
+          </g>
+        <path d="M 14 14 H 82 V 28 L 46 72 H 81 L 72.2 86 H 14 V 72 L 50 28 H 14 Z" fill="#ECEEE8"/>
+        <path d="M 82 86 L 127 14 H 145 L 190 86 H 170 L 136 31.6 L 102 86 Z" fill="#ECEEE8"/>
+        <polygon points="136,55 153,86 119,86" fill="#C8FF00"/>
+        <path d="M 199 86 V 14 H 217 L 257 65 V 14 H 274 V 86 H 256 L 216 35 V 86 Z" fill="#ECEEE8"/>
+        <path d="M 292 14 H 366 L 357.2 28 H 309 V 43 H 352 L 343.2 57 H 309 V 72 H 366 L 357.2 86 H 292 Z" fill="#ECEEE8"/>
+      </g>
+</svg>

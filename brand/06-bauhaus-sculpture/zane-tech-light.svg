@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170" role="img" aria-label="ZANE TECH — Bauhaus Sculpture">
+  <title>ZANE TECH — Bauhaus Sculpture</title>
+  <g transform="translate(24, 18)">
+        
+        <!-- Z: Ink slab + Vermilion pivot circle + diagonal wedge + Ink base -->
+        <rect x="14" y="12" width="48" height="18" fill="#101010"/>
+        <circle cx="77" cy="21" r="9.2" fill="#E84A27"/>
+        <polygon points="62,33 85,33 38,67 15,67" fill="#101010"/>
+        <rect x="14" y="70" width="72" height="18" fill="#101010"/>
+
+        <!-- A: Monumental solid Euclidean triangle + Cadmium Ochre optical lens circle -->
+        <polygon points="144,12 187,88 101,88" fill="#101010"/>
+        <circle cx="144" cy="63" r="14.5" fill="#F5B700"/>
+
+        <!-- N: Dual architectural pillars + Ultramarine Cobalt diagonal bridge -->
+        <rect x="202" y="12" width="21" height="76" fill="#101010"/>
+        <polygon points="223,12 223,39 257,88 257,61" fill="#1E40FF"/>
+        <rect x="257" y="12" width="21" height="76" fill="#101010"/>
+
+        <!-- E: Three monumental stemless constructivist slabs -->
+        <rect x="296" y="12" width="70" height="18" fill="#101010"/>
+        <rect x="296" y="41" width="54" height="18" fill="#101010"/>
+        <rect x="296" y="70" width="70" height="18" fill="#101010"/>
+      </g>
+    <line x1="38" y1="127.8" x2="285.4" y2="127.8" stroke="#101010" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M7.68 15.36L4.82 15.36L4.82 2.73L0 2.73L0 0.26L12.52 0.26L12.52 2.73L7.68 2.73L7.68 15.36M36.14 15.36L24.24 15.36L24.24 0.26L36.01 0.26L36.01 2.71L27.10 2.71L27.10 6.42L35.04 6.42L35.04 8.87L27.10 8.87L27.10 12.91L36.14 12.91L36.14 15.36M55.17 15.62Q52.86 15.62 51.22 14.81Q49.58 13.99 48.71 12.27Q47.84 10.54 47.84 7.81Q47.84 3.83 49.78 1.91Q51.71 0 55.17 0Q57.04 0 58.55 0.64Q60.05 1.28 60.94 2.56Q61.83 3.85 61.83 5.83L58.91 5.83Q58.91 4.73 58.44 3.97Q57.96 3.21 57.13 2.82Q56.29 2.42 55.21 2.42Q53.72 2.42 52.73 3Q51.74 3.59 51.26 4.73Q50.79 5.87 50.79 7.57L50.79 8.05Q50.79 9.77 51.26 10.91Q51.74 12.06 52.72 12.63Q53.69 13.20 55.21 13.20Q56.36 13.20 57.21 12.81Q58.07 12.43 58.55 11.67Q59.02 10.91 59.02 9.81L61.83 9.81Q61.83 11.79 60.95 13.08Q60.07 14.37 58.57 14.99Q57.06 15.62 55.17 15.62M76.75 15.36L73.89 15.36L73.89 0.26L76.75 0.26L76.75 6.40L83.79 6.40L83.79 0.26L86.65 0.26L86.65 15.36L83.79 15.36L83.79 8.87L76.75 8.87" transform="translate(303.35, 120.00)" fill="#1E40FF"/>
+</svg>

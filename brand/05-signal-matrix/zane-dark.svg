@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 136" width="444" height="136" role="img" aria-label="ZANE — Signal Matrix">
+  <title>ZANE — Signal Matrix</title>
+  <g transform="translate(24, 18)">
+        
+        <!-- Z (cols 0..4) -->
+        <rect x="16" y="14" width="76" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="64" y="30" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <circle cx="54" cy="52" r="6.4" fill="#E11D48"/>
+        <rect x="32" y="62" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="16" y="78" width="76" height="12" rx="3" fill="#F3F5F8"/>
+
+        <!-- A (cols 6..10) -->
+        <circle cx="150" cy="20" r="6.4" fill="#E11D48"/>
+        <rect x="128" y="30" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="160" y="30" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="112" y="46" width="12" height="44" rx="3" fill="#F3F5F8"/>
+        <rect x="176" y="46" width="12" height="44" rx="3" fill="#F3F5F8"/>
+        <rect x="128" y="62" width="44" height="12" rx="3" fill="#F3F5F8"/>
+
+        <!-- N (cols 12..16) -->
+        <rect x="208" y="14" width="12" height="76" rx="3" fill="#F3F5F8"/>
+        <rect x="224" y="30" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="240" y="46" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="256" y="62" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="272" y="14" width="12" height="76" rx="3" fill="#F3F5F8"/>
+
+        <!-- E (cols 18..22) -->
+        <rect x="304" y="14" width="76" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="304" y="30" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="304" y="46" width="44" height="12" rx="3" fill="#F3F5F8"/>
+        <circle cx="374" cy="52" r="6.4" fill="#E11D48"/>
+        <rect x="304" y="62" width="12" height="12" rx="3" fill="#F3F5F8"/>
+        <rect x="304" y="78" width="76" height="12" rx="3" fill="#F3F5F8"/>
+      </g>
+</svg>

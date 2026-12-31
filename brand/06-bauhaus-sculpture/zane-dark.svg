@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 136" width="430" height="136" role="img" aria-label="ZANE — Bauhaus Sculpture">
+  <title>ZANE — Bauhaus Sculpture</title>
+  <g transform="translate(24, 18)">
+        
+        <!-- Z: Ink slab + Vermilion pivot circle + diagonal wedge + Ink base -->
+        <rect x="14" y="12" width="48" height="18" fill="#FAF7F1"/>
+        <circle cx="77" cy="21" r="9.2" fill="#E84A27"/>
+        <polygon points="62,33 85,33 38,67 15,67" fill="#FAF7F1"/>
+        <rect x="14" y="70" width="72" height="18" fill="#FAF7F1"/>
+
+        <!-- A: Monumental solid Euclidean triangle + Cadmium Ochre optical lens circle -->
+        <polygon points="144,12 187,88 101,88" fill="#FAF7F1"/>
+        <circle cx="144" cy="63" r="14.5" fill="#F5B700"/>
+
+        <!-- N: Dual architectural pillars + Ultramarine Cobalt diagonal bridge -->
+        <rect x="202" y="12" width="21" height="76" fill="#FAF7F1"/>
+        <polygon points="223,12 223,39 257,88 257,61" fill="#3B6BFF"/>
+        <rect x="257" y="12" width="21" height="76" fill="#FAF7F1"/>
+
+        <!-- E: Three monumental stemless constructivist slabs -->
+        <rect x="296" y="12" width="70" height="18" fill="#FAF7F1"/>
+        <rect x="296" y="41" width="54" height="18" fill="#FAF7F1"/>
+        <rect x="296" y="70" width="70" height="18" fill="#FAF7F1"/>
+      </g>
+</svg>

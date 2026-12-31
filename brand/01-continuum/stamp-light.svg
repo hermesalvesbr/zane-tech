@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ZANE Stamp — Continuum">
+  <title>ZANE Stamp — Continuum</title>
+  <path d="M 14 16 H 47 C 52 16 53 19 49 23 L 18 47 C 14 50 15 51 21 51 H 62 C 66 51 68 49 71 44 L 83 19 C 85 15 88 15 90 19 L 106 51" fill="none" stroke="#090A0D" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 16 104 V 71 C 16 66 19 66 23 70 L 49 101 C 53 105 56 104 56 99 V 68" fill="none" stroke="#090A0D" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="72" y1="69" x2="106" y2="69" stroke="#090A0D" stroke-width="8.5" stroke-linecap="round"/>
+        <line x1="72" y1="86.5" x2="94" y2="86.5" stroke="#D9380A" stroke-width="8.5" stroke-linecap="round"/>
+        <circle cx="106" cy="86.5" r="4.4" fill="#D9380A"/>
+        <line x1="72" y1="104" x2="106" y2="104" stroke="#090A0D" stroke-width="8.5" stroke-linecap="round"/>
+</svg>

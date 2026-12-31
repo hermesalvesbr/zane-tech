@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ZANE Stamp — Phase Slice">
+  <title>ZANE Stamp — Phase Slice</title>
+  <defs>
+          <clipPath id="03-phase-slice-sd-t1"><rect x="0" y="0" width="125" height="31.5"/></clipPath>
+          <clipPath id="03-phase-slice-sd-b1"><rect x="0" y="34.5" width="125" height="25"/></clipPath>
+          <clipPath id="03-phase-slice-sd-t2"><rect x="0" y="60" width="125" height="25.5"/></clipPath>
+          <clipPath id="03-phase-slice-sd-b2"><rect x="0" y="88.5" width="125" height="25"/></clipPath>
+        </defs>
+        <g clip-path="url(#03-phase-slice-sd-t1)"><g transform="translate(5,0)" fill="#F4F0E6">
+        <path d="M 10 12 H 52 V 21 L 24 45 H 52 V 54 H 10 V 45 L 38 21 H 10 Z"/>
+        <path d="M 78 12 H 90 L 108 54 H 96 L 91.5 43.5 H 76.5 L 72 54 H 60 Z M 79.5 35.5 H 88.5 L 84 22 Z" fill-rule="evenodd"/>
+      </g></g>
+        <g clip-path="url(#03-phase-slice-sd-b1)" fill="#CF8E3E">
+        <path d="M 10 12 H 52 V 21 L 24 45 H 52 V 54 H 10 V 45 L 38 21 H 10 Z"/>
+        <path d="M 78 12 H 90 L 108 54 H 96 L 91.5 43.5 H 76.5 L 72 54 H 60 Z M 79.5 35.5 H 88.5 L 84 22 Z" fill-rule="evenodd"/>
+      </g>
+        <g clip-path="url(#03-phase-slice-sd-t2)"><g transform="translate(5,0)" fill="#F4F0E6">
+        <path d="M 10 108 V 66 H 22 L 42 92 V 66 H 54 V 108 H 42 L 22 82 V 108 Z"/>
+        <path d="M 66 66 H 106 V 75 H 77 V 83 H 101 V 91 H 77 V 99 H 106 V 108 H 66 Z"/>
+      </g></g>
+        <g clip-path="url(#03-phase-slice-sd-b2)" fill="#CF8E3E">
+        <path d="M 10 108 V 66 H 22 L 42 92 V 66 H 54 V 108 H 42 L 22 82 V 108 Z"/>
+        <path d="M 66 66 H 106 V 75 H 77 V 83 H 101 V 91 H 77 V 99 H 106 V 108 H 66 Z"/>
+      </g>
+</svg>

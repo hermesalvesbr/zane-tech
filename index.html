@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZANE · Zane Tech — 6 Propostas Disruptivas de Logotipo</title>
+<meta name="description" content="6 propostas disruptivas de identidade visual para a Zane Tech (zane.tech.br), onde o próprio lettering autoral ZANE é o logotipo e o símbolo.">
+<link rel="icon" href="./brand/01-continuum/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;900&family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;700&family=Outfit:wght@400;600&family=Plus+Jakarta+Sans:wght@500;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0B0C0F;
+  --surface: #14161B;
+  --surface-2: #1B1E25;
+  --border: rgba(255,255,255,0.09);
+  --border-strong: rgba(255,255,255,0.18);
+  --ink: #F4F5F7;
+  --muted: #9AA0AE;
+  --soft: #6C7382;
+  --ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --r: 18px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.6 var(--ui);
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+button { font-family: inherit; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
+
+/* TOPBAR */
+.topbar {
+  position: sticky; top: 0; z-index: 60;
+  background: rgba(11,12,15,0.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-in {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; min-height: 62px; flex-wrap: wrap; padding: 10px 0;
+}
+.brand-crumb {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.08em;
+}
+.brand-crumb .pill {
+  font: 500 10.5px/1 var(--mono);
+  padding: 5px 9px; border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  color: #D5D9E2; border: 1px solid var(--border); letter-spacing: 0.04em;
+}
+.jump-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.jump-nav a {
+  font-size: 12.5px; color: var(--muted);
+  padding: 6px 10px; border-radius: 999px;
+  border: 1px solid transparent; transition: all .16s;
+}
+.jump-nav a:hover {
+  color: #fff; background: rgba(255,255,255,0.07); border-color: var(--border);
+}
+
+/* HERO */
+.hero {
+  padding: 64px 0 42px;
+  border-bottom: 1px solid var(--border);
+}
+.eyebrow {
+  font: 500 11.5px/1 var(--mono); text-transform: uppercase;
+  letter-spacing: 0.14em; color: var(--muted); margin-bottom: 16px;
+}
+.hero h1 {
+  font-size: clamp(32px, 4.4vw, 56px);
+  line-height: 1.06; letter-spacing: -0.032em; font-weight: 700;
+  max-width: 960px; margin-bottom: 18px;
+}
+.hero h1 em {
+  font-style: normal;
+  background: linear-gradient(90deg, #FFFFFF, #9AA0AE);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero p.lead {
+  font-size: 17px; color: var(--muted); max-width: 800px; margin-bottom: 28px;
+}
+.rules-strip { display: flex; flex-wrap: wrap; gap: 9px; }
+.rule-chip {
+  font-size: 12.5px; color: #D7DBE4;
+  background: var(--surface); border: 1px solid var(--border);
+  padding: 7px 13px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.rule-chip span.dot { width: 6px; height: 6px; border-radius: 50%; background: #C8FF00; }
+
+/* CONTROLS */
+.section-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 20px; flex-wrap: wrap; margin: 48px 0 22px;
+}
+.section-head h2 { font-size: clamp(22px, 2.5vw, 30px); letter-spacing: -0.02em; font-weight: 700; }
+.section-head p { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
+
+.controls-bar {
+  display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 9px 12px; margin-bottom: 24px;
+}
+.ctrl-group { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.ctrl-label {
+  font: 500 10.5px/1 var(--mono); text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--soft); margin-right: 4px;
+}
+.ctrl-divider { width: 1px; height: 20px; background: var(--border); margin: 0 4px; }
+.seg-btn {
+  background: transparent; color: var(--muted);
+  border: 1px solid transparent; border-radius: 8px;
+  padding: 6px 10px; font-size: 12.5px; font-weight: 500;
+  transition: all .15s; white-space: nowrap;
+}
+.seg-btn:hover { color: #fff; background: rgba(255,255,255,0.06); }
+.seg-btn.active { background: #F4F5F7; color: #0B0C0F; font-weight: 600; }
+
+/* COMPARE GRID */
+.compare-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
+}
+.compare-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); overflow: hidden;
+  display: flex; flex-direction: column;
+  transition: transform .2s, border-color .2s;
+}
+.compare-card:hover { transform: translateY(-3px); border-color: var(--border-strong); }
+.compare-stage {
+  height: 215px; display: flex; align-items: center; justify-content: center;
+  padding: 28px 30px; position: relative; transition: background .25s;
+}
+.compare-stage img.logo-img {
+  max-height: 76px; max-width: 84%; width: auto; height: auto;
+  object-fit: contain; transition: all .2s;
+}
+.compare-stage.is-tech img.logo-img { max-height: 98px; }
+.compare-stage.is-stamp img.logo-img { max-height: 112px; }
+.compare-stage.is-compact img.logo-img { max-height: 26px; }
+.stage-badge {
+  position: absolute; top: 12px; left: 14px;
+  font: 500 11px/1 var(--mono); letter-spacing: 0.06em;
+  padding: 4px 8px; border-radius: 6px;
+  background: rgba(128,128,128,0.16); backdrop-filter: blur(6px);
+}
+.tab-sim {
+  position: absolute; bottom: 12px; right: 12px;
+  display: inline-flex; align-items: center; gap: 7px;
+  background: #23262E; color: #E5E7EB;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px 8px 4px 4px;
+  padding: 5px 10px; font-size: 11px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.tab-sim img { width: 16px; height: 16px; border-radius: 3px; }
+.compare-meta {
+  padding: 18px 20px 20px; border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 10px; flex: 1;
+}
+.compare-title-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+}
+.compare-title-row h3 { font-size: 16.5px; font-weight: 700; }
+.concept-tag {
+  font: 500 10.5px/1 var(--mono); color: var(--muted);
+  background: var(--surface-2); border: 1px solid var(--border);
+  padding: 4px 8px; border-radius: 6px; white-space: nowrap;
+}
+.compare-desc { font-size: 13.5px; color: var(--muted); flex: 1; }
+.mini-swatches {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 10px; border-top: 1px solid var(--border);
+}
+.dots { display: flex; gap: 6px; align-items: center; }
+.dot-swatch {
+  width: 17px; height: 17px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.22);
+}
+.dossier-link { font-size: 12.5px; font-weight: 600; color: #F4F5F7; }
+.dossier-link:hover { text-decoration: underline; }
+
+/* DOSSIERS */
+.dossier {
+  margin-top: 76px; padding-top: 56px;
+  border-top: 1px solid var(--border-strong);
+}
+.dossier-header {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap; margin-bottom: 28px;
+}
+.dossier-num {
+  font: 500 11.5px/1 var(--mono); letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 8px;
+}
+.dossier-header h2 {
+  font-size: clamp(28px, 3.4vw, 42px);
+  letter-spacing: -0.028em; line-height: 1.08; font-weight: 700;
+}
+.dossier-subtitle { color: var(--muted); font-size: 15.5px; max-width: 760px; margin-top: 10px; }
+.territory-pill {
+  font: 500 11.5px/1 var(--mono); padding: 8px 14px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border-strong); color: #E5E7EB;
+}
+
+.lockup-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px; margin-bottom: 16px;
+}
+.stage-box {
+  border-radius: var(--r); border: 1px solid var(--border);
+  padding: 36px 28px 28px; min-height: 204px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: relative;
+}
+.stage-box .stage-cap {
+  position: absolute; top: 12px; left: 16px;
+  font: 500 10.5px/1 var(--mono); letter-spacing: 0.06em; opacity: 0.65;
+}
+.stage-pair {
+  width: 100%; display: flex; flex-wrap: wrap;
+  align-items: center; justify-content: space-around;
+  gap: 24px; padding-top: 10px;
+}
+.stage-pair img.w-zane { max-height: 58px; max-width: 44%; width: auto; }
+.stage-pair img.w-tech { max-height: 82px; max-width: 44%; width: auto; }
+
+.sub-strip {
+  display: grid; grid-template-columns: 1fr 1.2fr 1.2fr 1.4fr 1fr;
+  gap: 14px; margin-bottom: 24px;
+}
+.mini-tile {
+  border-radius: 14px; border: 1px solid var(--border);
+  padding: 28px 16px 18px; min-height: 136px;
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+.mini-tile .cap {
+  position: absolute; top: 9px; left: 12px;
+  font: 500 10px/1 var(--mono); opacity: 0.62;
+}
+.mini-tile img { max-height: 62px; max-width: 88%; width: auto; }
+.fav-row { display: flex; align-items: flex-end; gap: 14px; }
+.fav-item { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.fav-item span { font: 500 10px/1 var(--mono); color: var(--muted); }
+
+/* MOCKUPS */
+.mockups-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px; margin-bottom: 24px;
+}
+.mockup-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); overflow: hidden;
+  cursor: zoom-in; transition: border-color .2s, transform .2s;
+}
+.mockup-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+.mockup-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.mockup-caption {
+  padding: 13px 16px; font-size: 13px; color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.mockup-caption strong { color: var(--ink); font-weight: 600; }
+.zoom-hint {
+  font: 500 11px/1 var(--mono); color: var(--soft);
+  white-space: nowrap; flex-shrink: 0;
+}
+
+/* SPECS & DOWNLOADS */
+.specs-grid {
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px;
+}
+.spec-panel {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 22px 24px;
+}
+.spec-panel h4 {
+  font: 500 11px/1 var(--mono); text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--muted); margin-bottom: 16px;
+}
+.palette-row {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 10px;
+}
+.swatch-btn {
+  text-align: left; background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 12px;
+  overflow: hidden; padding: 0; color: var(--ink);
+  transition: transform .15s, border-color .15s;
+}
+.swatch-btn:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+.swatch-color { height: 54px; width: 100%; }
+.swatch-info { padding: 8px 10px; }
+.swatch-name { display: block; font-size: 12px; font-weight: 600; }
+.swatch-hex { display: block; font: 400 11px/1.3 var(--mono); color: var(--muted); }
+
+.dl-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.dl-chip {
+  font: 500 11.5px/1 var(--mono); color: #D8DCE6;
+  background: var(--surface-2); border: 1px solid var(--border);
+  padding: 8px 11px; border-radius: 8px; transition: all .15s;
+}
+.dl-chip:hover { background: #F4F5F7; color: #0B0C0F; border-color: #F4F5F7; }
+
+/* DECISION TABLE */
+.table-wrap {
+  margin-top: 76px; padding-top: 48px; border-top: 1px solid var(--border-strong);
+}
+.table-scroll {
+  overflow-x: auto; border: 1px solid var(--border);
+  border-radius: var(--r); background: var(--surface); margin-top: 20px;
+}
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td {
+  padding: 13px 16px; text-align: left;
+  border-bottom: 1px solid var(--border); vertical-align: top;
+}
+th {
+  font: 500 11px/1.3 var(--mono); text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--muted); background: rgba(255,255,255,0.03);
+}
+tr:last-child td { border-bottom: none; }
+td strong { color: #fff; }
+
+.next-phase {
+  margin: 56px 0 72px;
+  background: var(--surface); border: 1px solid var(--border-strong);
+  border-radius: var(--r); padding: 28px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap;
+}
+.next-phase h3 { font-size: 19px; margin-bottom: 6px; }
+.next-phase p { color: var(--muted); font-size: 14.5px; max-width: 720px; }
+.phase-badge {
+  font: 500 11.5px/1 var(--mono); padding: 10px 15px;
+  border-radius: 10px; background: var(--surface-2);
+  border: 1px solid var(--border); color: #D5D9E2; white-space: nowrap;
+}
+
+/* LIGHTBOX & TOAST */
+.lightbox {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(8,9,12,0.93); backdrop-filter: blur(12px);
+  display: none; align-items: center; justify-content: center;
+  padding: 32px; cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 94vw; max-height: 88vh; border-radius: 14px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.65);
+}
+.lightbox-cap {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+  background: rgba(20,22,28,0.92); border: 1px solid var(--border-strong);
+  padding: 8px 16px; border-radius: 999px; font-size: 13px; color: #E5E7EB;
+  max-width: 90vw; text-align: center;
+}
+.toast {
+  position: fixed; bottom: 24px; right: 24px; z-index: 300;
+  background: #F4F5F7; color: #0B0C0F; font-size: 13px; font-weight: 600;
+  padding: 10px 16px; border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+  opacity: 0; transform: translateY(10px); pointer-events: none; transition: all .2s;
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 1060px) {
+  .compare-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sub-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .specs-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .wrap { padding: 0 16px; }
+  .compare-grid, .lockup-grid, .mockups-grid { grid-template-columns: 1fr; }
+  .sub-strip { grid-template-columns: 1fr; }
+  .ctrl-divider { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand-crumb">
+      <span>ZANE</span>
+      <span class="pill">6 ESCULTURAS TIPOGRÁFICAS · FASE 1</span>
+    </div>
+    <nav class="jump-nav" aria-label="Propostas">
+      <a href="#comparativo">Comparativo</a>
+      <a href="#p01">01 Continuum</a>
+      <a href="#p02">02 Sine/Logic</a>
+      <a href="#p03">03 Phase Slice</a>
+      <a href="#p04">04 Tessera</a>
+      <a href="#p05">05 Signal</a>
+      <a href="#p06">06 Bauhaus</a>
+      <a href="#matriz">Matriz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">Identidade Visual Disruptiva · zane.tech.br · v2</div>
+    <h1><em>ZANE</em> é o logotipo e o símbolo — 6 propostas autorais</h1>
+    <p class="lead">
+      Nenhum ícone "Z" redundante ao lado do nome. Cada proposta esculpe as próprias 4 letras <strong>Z · A · N · E</strong> em geometria vetorial exclusiva para uma entidade de inovação disruptiva em software e hardware, com equipe internacional de PhDs, doutores e mestres.
+    </p>
+    <div class="rules-strip">
+      <span class="rule-chip"><span class="dot"></span>Zero ícone separado — ZANE é o símbolo</span>
+      <span class="rule-chip"><span class="dot"></span>ZANE puro + ZANE TECH + Selo 2×2 ZA/NE</span>
+      <span class="rule-chip"><span class="dot"></span>Nome limpo · grafia ZANE com E</span>
+      <span class="rule-chip"><span class="dot"></span>Zero vínculo visual com a Z-Future</span>
+      <span class="rule-chip"><span class="dot"></span>66 SVGs autorais em curvas + 12 protótipos de hardware</span>
+    </div>
+  </section>
+
+  <!-- COMPARATIVE BOARD -->
+  <section id="comparativo">
+    <div class="section-head">
+      <div>
+        <h2>Painel Comparativo Lado a Lado</h2>
+        <p>Teste instantaneamente <strong>ZANE puro</strong>, <strong>ZANE TECH</strong>, o <strong>Selo 2×2 (ZA/NE)</strong>, fundos claro/escuro/P&amp;B e escala compacta.</p>
+      </div>
+    </div>
+
+    <div class="controls-bar" role="toolbar" aria-label="Controles de comparação">
+      <div class="ctrl-group" data-control="variant">
+        <span class="ctrl-label">Forma</span>
+        <button class="seg-btn active" data-val="zane">ZANE puro</button>
+        <button class="seg-btn" data-val="zane-tech">ZANE TECH</button>
+        <button class="seg-btn" data-val="stamp">Selo 2×2 (ZA/NE)</button>
+      </div>
+      <div class="ctrl-divider"></div>
+      <div class="ctrl-group" data-control="mode">
+        <span class="ctrl-label">Fundo</span>
+        <button class="seg-btn active" data-val="dark">Escuro</button>
+        <button class="seg-btn" data-val="light">Claro</button>
+        <button class="seg-btn" data-val="mono-b">Mono Preto</button>
+        <button class="seg-btn" data-val="mono-w">Mono Branco</button>
+      </div>
+      <div class="ctrl-divider"></div>
+      <div class="ctrl-group" data-control="scale">
+        <span class="ctrl-label">Escala</span>
+        <button class="seg-btn active" data-val="normal">Normal</button>
+        <button class="seg-btn" data-val="compact">Mini (Navbar)</button>
+      </div>
+    </div>
+
+    <div class="compare-grid" id="compareGrid"></div>
+  </section>
+
+  <!-- DOSSIERS -->
+  <div id="dossiersRoot"></div>
+
+  <!-- MATRIX -->
+  <section id="matriz" class="table-wrap">
+    <div class="eyebrow">Síntese Executiva</div>
+    <h2>Matriz Comparativa das 6 Esculturas</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Proposta</th>
+            <th>Mecanismo Criativo em Z·A·N·E</th>
+            <th>Referência de Ousadia</th>
+            <th>Destaque em Hardware</th>
+            <th>Personalidade de Marca</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>01 · Continuum</strong></td>
+            <td><code>Z—A—N</code> em traço único contínuo sem barra no A + <code>E</code> de 3 barramentos com emissor laranja</td>
+            <td>NASA Worm (1975) × Circuito de Alta Frequência</td>
+            <td>Excepcional fresado em CNC, alumínio anodizado e PCB preta ENIG</td>
+            <td>Icônica, atemporal, precisão aeroespacial e engenharia limpa</td>
+          </tr>
+          <tr>
+            <td><strong>02 · Sine / Logic</strong></td>
+            <td>Mutação dentro da palavra: <code>ZA</code> em onda senoidal orgânica → <code>NE</code> em silício chanfrado com bit binário</td>
+            <td>Sony VAIO × MIT Media Lab</td>
+            <td>Brilha em vidro óptico, materiais translúcidos e iluminação interna</td>
+            <td>Conceitualmente genial — narra hardware + software em 0,2 segundos</td>
+          </tr>
+          <tr>
+            <td><strong>03 · Phase Slice</strong></td>
+            <td>Monólito brutalista atravessado por fenda fotolitográfica com deslocamento quântico de fase</td>
+            <td>Fotolitografia de Semicondutores × Editorial Suíço</td>
+            <td>Sofisticação máxima em metal petróleo fosco, cobre escovado e hot-stamping</td>
+            <td>Autoridade PhD, prestígio científico e luxo intelectual atemporal</td>
+          </tr>
+          <tr>
+            <td><strong>04 · Tessera Lock</strong></td>
+            <td>Encaixe cristalográfico paralelo (~60°) travando <code>ZANE</code> em peça única + delta Volt no coração do <code>A</code></td>
+            <td>Cristalografia / Grafeno × Robótica de Fronteira</td>
+            <td>DNA nativo de placas abertas, chassis de robótica e cases industriais</td>
+            <td>Agressiva, tecnológica, velocidade e disrupção de alto desempenho</td>
+          </tr>
+          <tr>
+            <td><strong>05 · Signal Matrix</strong></td>
+            <td>Letras construídas por trilhos e células micro-LED programáveis com 3 focos Laser Carmim</td>
+            <td>Nothing × Instrumentação Óptica / CERN</td>
+            <td>Pronta para acender fisicamente em LEDs e gravar em titânio aeroespacial</td>
+            <td>Viva, programável, rigor de laboratório europeu e fotônica</td>
+          </tr>
+          <tr>
+            <td><strong>06 · Bauhaus Sculpture</strong></td>
+            <td>Geometria euclidiana radical: <code>A</code> triângulo sólido com lente ocre, pivô vermelhão e ponte ultramarino</td>
+            <td>Bauhaus 2026 × Teenage Engineering × MoMA</td>
+            <td>Colecionável em consoles modulares e dispositivos industriais autorais</td>
+            <td>Máxima criatividade disruptiva, cultura global e arte + engenharia</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="next-phase">
+    <div>
+      <h3>Portão de Decisão · Fase 1 → Fase 2 (`zane.tech.br`)</h3>
+      <p>
+        Escolha a escultura vencedora (ou combine elementos — por exemplo, a geometria de uma com a paleta de outra). Assim que o logotipo for aprovado, abrimos o planejamento completo do site institucional <strong>zane.tech.br</strong>.
+      </p>
+    </div>
+    <span class="phase-badge">AGUARDANDO ESCOLHA DA MARCA</span>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Ampliar mockup">
+  <img id="lightboxImg" alt="Mockup ampliado">
+  <div class="lightbox-cap" id="lightboxCap"></div>
+</div>
+<div class="toast" id="toast">Copiado!</div>
+
+<script>
+const PROPOSALS = [
+  {
+    num: "01",
+    id: "01-continuum",
+    anchor: "p01",
+    name: "Continuum",
+    conceptTag: "Traço Único · Circuito",
+    territory: "NASA Worm × Engenharia de Silício",
+    shortDesc: "Z—A—N unidos em um único fluxo tubular ininterrupto (A sem barra transversal), encerrado por um E em 3 barramentos com emissor laranja-sinal.",
+    rationale: "Inspirada na ousadia atemporal do NASA Worm (1975) e em trilhas de PCB de alta frequência. Em vez de um ícone ao lado do texto, a própria trajetória contínua de Z → A → N transforma a palavra em um circuito físico, culminando na barra central energizada do E em Laranja Sinal (#FF4D1A).",
+    darkBg: "#090A0D",
+    lightBg: "#F4F4F0",
+    darkInk: "#F4F4F0",
+    lightInk: "#090A0D",
+    colors: [
+      { name: "Carbono", hex: "#090A0D" },
+      { name: "Titânio", hex: "#F4F4F0" },
+      { name: "Laranja Sinal", hex: "#FF4D1A" },
+      { name: "Laranja Print", hex: "#D9380A" },
+      { name: "Aço", hex: "#A2A9B5" },
+    ],
+    hardwareCap: "Módulo Edge-AI em alumínio anodizado CNC com ZANE contínuo gravado no chassi",
+    showcaseCap: "PCB preta ENIG ouro com ZANE TECH em serigrafia, crachá anodizado e cartão carbono",
+  },
+  {
+    num: "02",
+    id: "02-sine-logic",
+    anchor: "p02",
+    name: "Sine / Logic",
+    conceptTag: "Analógico → Digital",
+    territory: "Conceito Dual (VAIO) × Deep-Tech",
+    shortDesc: "A metade ZA nasce como onda senoidal fluida e orgânica; a metade NE cristaliza abruptamente em silício chanfrado de precisão com bit binário no E.",
+    rationale: "Traduz a essência da Zane Tech dentro das próprias letras: física, criatividade humana e materiais na curva contínua orgânica de ZA; algoritmos, hardware e silício na geometria cortante de 45°/90° de NE. A história inteira da empresa existe mesmo em 1 cor monocromática.",
+    darkBg: "#0C081C",
+    lightBg: "#FAF8FF",
+    darkInk: "#FAF8FF",
+    lightInk: "#120C2B",
+    colors: [
+      { name: "Obsidiana Índigo", hex: "#0C081C" },
+      { name: "Gelo", hex: "#FAF8FF" },
+      { name: "Violeta Onda", hex: "#A78BFA" },
+      { name: "Menta Silício", hex: "#0EE5A8" },
+      { name: "Esmeralda Print", hex: "#047857" },
+    ],
+    hardwareCap: "Núcleo óptico-neural em vidro fosco e alumínio índigo com ZANE iluminado na frente",
+    showcaseCap: "Caixa rígida índigo com ZANE TECH e passe translúcido em vidro óptico",
+  },
+  {
+    num: "03",
+    id: "03-phase-slice",
+    anchor: "p03",
+    name: "Phase Slice",
+    conceptTag: "Corte Quântico · Cobre",
+    territory: "Fotolitografia × Instituto Científico",
+    shortDesc: "Lettering monolítico pesado atravessado por uma fenda fotolitográfica horizontal deslocada em phase-shift, unindo petróleo, marfim e cobre.",
+    rationale: "A metade superior de ZANE desliza lateralmente sobre a metade inferior em cobre metálico, evocando máscaras de fotolitografia de chips, refração óptica e física quântica. Transmite prestígio acadêmico imediato para universidades, governos, indústria pesada e investidores internacionais.",
+    darkBg: "#092220",
+    lightBg: "#F4F0E6",
+    darkInk: "#F4F0E6",
+    lightInk: "#092220",
+    colors: [
+      { name: "Verde Petróleo", hex: "#092220" },
+      { name: "Marfim Mineral", hex: "#F4F0E6" },
+      { name: "Cobre PCB", hex: "#CF8E3E" },
+      { name: "Cobre Print", hex: "#9A5F16" },
+    ],
+    hardwareCap: "Espectrômetro fotônico portátil em alumínio petróleo e placa de cobre escovado",
+    showcaseCap: "Caixa em linho petróleo com hot-stamping cobre/marfim, cartão algodão e cilindro de cobre",
+  },
+  {
+    num: "04",
+    id: "04-tessera-lock",
+    anchor: "p04",
+    name: "Tessera Lock",
+    conceptTag: "Bloco Cristalográfico",
+    territory: "Grafeno / 60° × Robótica & FPGA",
+    shortDesc: "As 4 letras travam em ângulos paralelos de cristalografia (~60°) formando um monólito stealth único com núcleo delta Verde-Volt dentro do A.",
+    rationale: "As diagonais paralelas entre Z, A e N criam canais de precisão a laser uniformes e transformam a palavra inteira em um emblema fechado de alta velocidade. O triângulo delta Verde-Volt no coração do A injeta energia disruptiva sem comprometer a gravidade industrial do conjunto.",
+    darkBg: "#0C0D0B",
+    lightBg: "#ECEEE8",
+    darkInk: "#ECEEE8",
+    lightInk: "#0C0D0B",
+    colors: [
+      { name: "Preto Asfalto", hex: "#0C0D0B" },
+      { name: "Concreto Claro", hex: "#ECEEE8" },
+      { name: "Verde Volt", hex: "#C8FF00" },
+      { name: "Chumbo", hex: "#3D4735" },
+    ],
+    hardwareCap: "Controlador modular de robótica/FPGA com tampa fumê e ZANE gravado no painel frontal",
+    showcaseCap: "Flight case técnico anodizado com fecho volt, credencial e placa PCB preta",
+  },
+  {
+    num: "05",
+    id: "05-signal-matrix",
+    anchor: "p05",
+    name: "Signal Matrix",
+    conceptTag: "Matriz Micro-LED",
+    territory: "Fotônica × Instrumentação Aeroespacial",
+    shortDesc: "ZANE montado em grade programável de trilhos e células de hardware com 3 pontos focais em Vermelho Laser (centro do Z, ápice do A, ponta do E).",
+    rationale: "Uma identidade viva e programável desde o primeiro pixel: o logotipo parece pronto para acender fisicamente em micro-LEDs na carcaça de um dispositivo ou animar pulso a pulso na web. Os três fótons em Vermelho Laser (#E11D48) criam assinatura imediata sobre titânio e cerâmica branca.",
+    darkBg: "#12161D",
+    lightBg: "#F3F5F8",
+    darkInk: "#F3F5F8",
+    lightInk: "#12161D",
+    colors: [
+      { name: "Grafite Espacial", hex: "#12161D" },
+      { name: "Branco Lab", hex: "#F3F5F8" },
+      { name: "Laser Carmim", hex: "#E11D48" },
+      { name: "Prata Titânio", hex: "#94A3B8" },
+    ],
+    hardwareCap: "Sensor fotônico / núcleo CubeSat em titânio jateado e cerâmica branca com anel carmim",
+    showcaseCap: "Placa arquitetônica em grafite escovado iluminada e crachá em vidro fosco chanfrado",
+  },
+  {
+    num: "06",
+    id: "06-bauhaus-sculpture",
+    anchor: "p06",
+    name: "Bauhaus Sculpture",
+    conceptTag: "Escultura Euclidiana",
+    territory: "Bauhaus 2026 × Design Industrial Icônico",
+    shortDesc: "Cada letra é uma obra geométrica pura: Z com pivô vermelhão, A triângulo sólido com lente ocre, N com ponte ultramarino e E em 3 blocos monumentais.",
+    rationale: "A proposta mais radicalmente criativa — celebra uma equipe multinacional de inventores onde engenharia de ponta encontra arte de museu. Sem usar nenhuma fonte pronta, as quatro formas geométricas criam um logotipo colecionável e impossível de confundir com qualquer empresa de tecnologia convencional.",
+    darkBg: "#101010",
+    lightBg: "#FAF7F1",
+    darkInk: "#FAF7F1",
+    lightInk: "#101010",
+    colors: [
+      { name: "Preto Tinta", hex: "#101010" },
+      { name: "Off-White Galeria", hex: "#FAF7F1" },
+      { name: "Ultramarino", hex: "#1E40FF" },
+      { name: "Vermelhão", hex: "#E84A27" },
+      { name: "Ocre Cádmio", hex: "#F5B700" },
+    ],
+    hardwareCap: "Console modular de prototipagem em alumínio claro com controles táteis primários",
+    showcaseCap: "Slipcase preto galeria com ZANE TECH, caderno de linho creme e blocos anodizados",
+  },
+];
+
+const state = { variant: "zane", mode: "dark", scale: "normal" };
+
+function getCompareAsset(p) {
+  if (state.mode === "mono-b") {
+    const file = state.variant === "zane-tech" ? "mono-tech-black.svg" : "mono-black.svg";
+    return { src: `./brand/${p.id}/${file}`, bg: "#FFFFFF", fg: "#101010", kind: state.variant };
+  }
+  if (state.mode === "mono-w") {
+    return { src: `./brand/${p.id}/mono-white.svg`, bg: "#0A0A0A", fg: "#FFFFFF", kind: "zane" };
+  }
+  const bg = state.mode === "dark" ? p.darkBg : p.lightBg;
+  const fg = state.mode === "dark" ? p.darkInk : p.lightInk;
+  const file =
+    state.variant === "stamp"
+      ? `stamp-${state.mode}.svg`
+      : state.variant === "zane-tech"
+      ? `zane-tech-${state.mode}.svg`
+      : `zane-${state.mode}.svg`;
+  return { src: `./brand/${p.id}/${file}`, bg, fg, kind: state.variant };
+}
+
+function renderCompareGrid() {
+  const root = document.getElementById("compareGrid");
+  root.innerHTML = PROPOSALS.map((p) => {
+    const a = getCompareAsset(p);
+    const stageCls = [
+      "compare-stage",
+      a.kind === "zane-tech" ? "is-tech" : "",
+      a.kind === "stamp" ? "is-stamp" : "",
+      state.scale === "compact" ? "is-compact" : "",
+    ].join(" ");
+    const dots = p.colors
+      .map((c) => `<span class="dot-swatch" style="background:${c.hex}" title="${c.name} (${c.hex})"></span>`)
+      .join("");
+    return `
+      <article class="compare-card">
+        <div class="${stageCls}" style="background:${a.bg}; color:${a.fg}">
+          <span class="stage-badge">${p.num}</span>
+          <img class="logo-img" src="${a.src}" alt="ZANE ${p.name}">
+          <div class="tab-sim" title="Favicon 16px real usando selo ZA/NE">
+            <img src="./brand/${p.id}/favicon.svg" alt="Favicon ${p.name}">
+            <span>zane.tech.br</span>
+          </div>
+        </div>
+        <div class="compare-meta">
+          <div class="compare-title-row">
+            <h3>${p.num} · ${p.name}</h3>
+            <span class="concept-tag">${p.conceptTag}</span>
+          </div>
+          <p class="compare-desc">${p.shortDesc}</p>
+          <div class="mini-swatches">
+            <div class="dots">${dots}</div>
+            <a class="dossier-link" href="#${p.anchor}">Ver dossiê →</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderDossiers() {
+  const root = document.getElementById("dossiersRoot");
+  root.innerHTML = PROPOSALS.map((p) => {
+    const swatches = p.colors
+      .map(
+        (c) => `
+      <button class="swatch-btn" data-copy="${c.hex}" title="Clique para copiar ${c.hex}">
+        <div class="swatch-color" style="background:${c.hex}"></div>
+        <div class="swatch-info">
+          <span class="swatch-name">${c.name}</span>
+          <span class="swatch-hex">${c.hex}</span>
+        </div>
+      </button>`
+      )
+      .join("");
+
+    return `
+      <section class="dossier" id="${p.anchor}">
+        <div class="dossier-header">
+          <div>
+            <div class="dossier-num">Proposta ${p.num} de 06 · ${p.conceptTag}</div>
+            <h2>${p.name}</h2>
+            <p class="dossier-subtitle">${p.rationale}</p>
+          </div>
+          <span class="territory-pill">${p.territory}</span>
+        </div>
+
+        <div class="lockup-grid">
+          <div class="stage-box" style="background:${p.darkBg}; color:${p.darkInk}">
+            <span class="stage-cap">FUNDO ESCURO · ZANE &amp; ZANE TECH</span>
+            <div class="stage-pair">
+              <img class="w-zane" src="./brand/${p.id}/zane-dark.svg" alt="${p.name} ZANE escuro">
+              <img class="w-tech" src="./brand/${p.id}/zane-tech-dark.svg" alt="${p.name} ZANE TECH escuro">
+            </div>
+          </div>
+          <div class="stage-box" style="background:${p.lightBg}; color:${p.lightInk}">
+            <span class="stage-cap">FUNDO CLARO · ZANE &amp; ZANE TECH</span>
+            <div class="stage-pair">
+              <img class="w-zane" src="./brand/${p.id}/zane-light.svg" alt="${p.name} ZANE claro">
+              <img class="w-tech" src="./brand/${p.id}/zane-tech-light.svg" alt="${p.name} ZANE TECH claro">
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-strip">
+          <div class="mini-tile" style="background:${p.darkBg}; color:${p.darkInk}">
+            <span class="cap">SELO 2×2 (ZA/NE)</span>
+            <img src="./brand/${p.id}/stamp-dark.svg" alt="${p.name} selo quadrado" style="max-height:78px">
+          </div>
+          <div class="mini-tile" style="background:#FFFFFF; color:#101010">
+            <span class="cap">MONOCROMÁTICO P&amp;B</span>
+            <img src="./brand/${p.id}/mono-black.svg" alt="${p.name} mono preto">
+          </div>
+          <div class="mini-tile" style="background:#0A0A0A; color:#FFFFFF">
+            <span class="cap">NEGATIVO</span>
+            <img src="./brand/${p.id}/mono-white.svg" alt="${p.name} mono branco">
+          </div>
+          <div class="mini-tile" style="background:${p.darkBg}; color:${p.darkInk}">
+            <span class="cap">ENGENHARIA GEOMÉTRICA</span>
+            <img src="./brand/${p.id}/construction-grid.svg" alt="${p.name} grid construtivo">
+          </div>
+          <div class="mini-tile" style="background:var(--surface); color:var(--ink)">
+            <span class="cap">FAVICON REAL</span>
+            <div class="fav-row">
+              <div class="fav-item"><img src="./brand/${p.id}/favicon.svg" width="44" height="44" alt=""><span>44px</span></div>
+              <div class="fav-item"><img src="./brand/${p.id}/favicon.svg" width="24" height="24" alt=""><span>24px</span></div>
+              <div class="fav-item"><img src="./brand/${p.id}/favicon.svg" width="16" height="16" alt=""><span>16px</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mockups-grid">
+          <figure class="mockup-card" data-zoom="./brand/${p.id}/mockups/hardware-prototype.png" data-cap="${p.num} · ${p.name} — ${p.hardwareCap}">
+            <img src="./brand/${p.id}/mockups/hardware-prototype.png" alt="${p.hardwareCap}">
+            <figcaption class="mockup-caption">
+              <span><strong>Protótipo de Hardware</strong> · ${p.hardwareCap}</span>
+              <span class="zoom-hint">AMPLIAR ↗</span>
+            </figcaption>
+          </figure>
+          <figure class="mockup-card" data-zoom="./brand/${p.id}/mockups/brand-showcase.png" data-cap="${p.num} · ${p.name} — ${p.showcaseCap}">
+            <img src="./brand/${p.id}/mockups/brand-showcase.png" alt="${p.showcaseCap}">
+            <figcaption class="mockup-caption">
+              <span><strong>Aplicação da Marca</strong> · ${p.showcaseCap}</span>
+              <span class="zoom-hint">AMPLIAR ↗</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-panel">
+            <h4>Paleta de Cores (clique para copiar HEX)</h4>
+            <div class="palette-row">${swatches}</div>
+          </div>
+          <div class="spec-panel">
+            <h4>Arquivos Vetoriais SVG (Curvas Puras)</h4>
+            <p style="font-size:13.5px; color:var(--muted)">
+              Todos os vetores são desenhados em curvas <code>&lt;path&gt;</code> sem dependência de fontes — prontos para web, Illustrator, Figma, serigrafia de PCB e usinagem a laser.
+            </p>
+            <div class="dl-row">
+              <a class="dl-chip" href="./brand/${p.id}/zane-dark.svg" download>zane-dark.svg ↓</a>
+              <a class="dl-chip" href="./brand/${p.id}/zane-light.svg" download>zane-light.svg ↓</a>
+              <a class="dl-chip" href="./brand/${p.id}/zane-tech-dark.svg" download>zane-tech-dark.svg ↓</a>
+              <a class="dl-chip" href="./brand/${p.id}/zane-tech-light.svg" download>zane-tech-light.svg ↓</a>
+              <a class="dl-chip" href="./brand/${p.id}/stamp-dark.svg" download>stamp-2x2.svg ↓</a>
+              <a class="dl-chip" href="./brand/${p.id}/mono-black.svg" download>mono-black.svg ↓</a>
+              <a class="dl-chip" href="./brand/${p.id}/favicon.svg" download>favicon.svg ↓</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }).join("");
+}
+
+document.querySelectorAll(".ctrl-group").forEach((group) => {
+  const key = group.dataset.control;
+  group.querySelectorAll(".seg-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      group.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state[key] = btn.dataset.val;
+      renderCompareGrid();
+    });
+  });
+});
+
+let toastTimer;
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 1800);
+}
+
+document.addEventListener("click", (e) => {
+  const swatch = e.target.closest(".swatch-btn");
+  if (swatch) {
+    const hex = swatch.dataset.copy;
+    navigator.clipboard?.writeText(hex).catch(() => {});
+    showToast(`Cor ${hex} copiada`);
+    return;
+  }
+  const card = e.target.closest(".mockup-card");
+  if (card) {
+    const lb = document.getElementById("lightbox");
+    document.getElementById("lightboxImg").src = card.dataset.zoom;
+    document.getElementById("lightboxCap").textContent = card.dataset.cap;
+    lb.classList.add("open");
+    return;
+  }
+  if (e.target.closest("#lightbox")) {
+    document.getElementById("lightbox").classList.remove("open");
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open");
+});
+
+renderCompareGrid();
+renderDossiers();
+</script>
+</body>
+</html>

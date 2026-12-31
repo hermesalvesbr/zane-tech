@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ZANE Stamp — Bauhaus Sculpture">
+  <title>ZANE Stamp — Bauhaus Sculpture</title>
+  <!-- Z top-left -->
+        <rect x="11" y="12" width="26" height="10" fill="#FAF7F1"/>
+        <circle cx="46" cy="17" r="5" fill="#E84A27"/>
+        <polygon points="38,24 51,24 25,43 12,43" fill="#FAF7F1"/>
+        <rect x="11" y="45" width="40" height="10" fill="#FAF7F1"/>
+        <!-- A top-right -->
+        <polygon points="86,12 110,55 62,55" fill="#FAF7F1"/>
+        <circle cx="86" cy="40.5" r="8" fill="#F5B700"/>
+        <!-- N bottom-left -->
+        <rect x="11" y="66" width="12" height="42" fill="#FAF7F1"/>
+        <polygon points="23,66 23,81 40,108 40,93" fill="#3B6BFF"/>
+        <rect x="40" y="66" width="12" height="42" fill="#FAF7F1"/>
+        <!-- E bottom-right -->
+        <rect x="66" y="66" width="42" height="10" fill="#FAF7F1"/>
+        <rect x="66" y="82" width="32" height="10" fill="#FAF7F1"/>
+        <rect x="66" y="98" width="42" height="10" fill="#FAF7F1"/>
+</svg>

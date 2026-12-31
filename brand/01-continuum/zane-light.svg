@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 136" width="444" height="136" role="img" aria-label="ZANE — Continuum">
+  <title>ZANE — Continuum</title>
+  <g transform="translate(24, 18)">
+        
+        <path d="M 16 18 H 74 C 84 18 86 22 79 29 L 25 75 C 18 81 20 82 30 82 H 104 C 111 82 114 79 118 72 L 142 23 C 145 17 151 17 154 23 L 178 72 C 182 79 185 82 192 82 H 208 C 214 82 216 79 216 72 V 26 C 216 17 221 16 227 23 L 273 77 C 279 84 284 83 284 74 V 18" fill="none" stroke="#090A0D" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- E: Three parallel signal bus bars + active center orange emitter -->
+        <line x1="316" y1="18" x2="384" y2="18" stroke="#090A0D" stroke-width="12.5" stroke-linecap="round"/>
+        <line x1="316" y1="50" x2="361" y2="50" stroke="#D9380A" stroke-width="12.5" stroke-linecap="round"/>
+        <circle cx="382" cy="50" r="6.4" fill="#D9380A"/>
+        <line x1="316" y1="82" x2="384" y2="82" stroke="#090A0D" stroke-width="12.5" stroke-linecap="round"/>
+      </g>
+</svg>

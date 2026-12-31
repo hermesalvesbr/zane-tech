@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 170" width="442" height="170" role="img" aria-label="ZANE TECH — Phase Slice">
+  <title>ZANE TECH — Phase Slice</title>
+  <g transform="translate(24, 18)">
+        <defs>
+          <clipPath id="03-phase-slice-mtb-top"><rect x="0" y="0" width="420" height="47.2"/></clipPath>
+          <clipPath id="03-phase-slice-mtb-bot"><rect x="0" y="52.8" width="420" height="50"/></clipPath>
+        </defs>
+        
+        <!-- Upper photolithographic mask shifted +9.5px right -->
+        <g clip-path="url(#03-phase-slice-mtb-top)">
+          <g transform="translate(9.5, 0)" fill="#0A0A0A">
+            
+        <!-- Z -->
+        <path d="M 12 12 H 88 V 27 L 37 73 H 88 V 88 H 12 V 73 L 63 27 H 12 Z"/>
+        <!-- A (flat architectural top + strong crossbar anchored below kerf) -->
+        <path d="M 134 12 H 154 L 188 88 H 167 L 159 69 H 129 L 121 88 H 100 Z M 134 55 H 154 L 144 30 Z" fill-rule="evenodd"/>
+        <!-- N -->
+        <path d="M 204 88 V 12 H 224 L 263 59 V 12 H 283 V 88 H 263 L 224 41 V 88 Z"/>
+        <!-- E -->
+        <path d="M 302 12 H 370 V 27 H 321 V 42 H 362 V 58 H 321 V 73 H 370 V 88 H 302 Z"/>
+      
+          </g>
+        </g>
+        <!-- Lower grounded copper substrate -->
+        <g clip-path="url(#03-phase-slice-mtb-bot)" fill="#0A0A0A" opacity="0.65">
+          
+        <!-- Z -->
+        <path d="M 12 12 H 88 V 27 L 37 73 H 88 V 88 H 12 V 73 L 63 27 H 12 Z"/>
+        <!-- A (flat architectural top + strong crossbar anchored below kerf) -->
+        <path d="M 134 12 H 154 L 188 88 H 167 L 159 69 H 129 L 121 88 H 100 Z M 134 55 H 154 L 144 30 Z" fill-rule="evenodd"/>
+        <!-- N -->
+        <path d="M 204 88 V 12 H 224 L 263 59 V 12 H 283 V 88 H 263 L 224 41 V 88 Z"/>
+        <!-- E -->
+        <path d="M 302 12 H 370 V 27 H 321 V 42 H 362 V 58 H 321 V 73 H 370 V 88 H 302 Z"/>
+      
+        </g>
+      </g>
+    <line x1="38" y1="127.9" x2="303.2" y2="127.9" stroke="#0A0A0A" stroke-opacity="0.28" stroke-width="1.5"/>
+    <path d="M7.02 15.44L5.16 15.44L5.16 2.09L0 2.09L0 0.31L12.18 0.31L12.18 2.09L7.02 2.09L7.02 15.44M33.41 15.44L23.86 15.44L23.86 0.31L33.41 0.31L33.41 2.09L25.73 2.09L25.73 6.82L32.16 6.82L32.16 8.60L25.73 8.60L25.73 13.66L33.41 13.66L33.41 15.44M51.63 15.75Q49.37 15.75 47.79 14.75Q46.22 13.76 45.39 11.98Q44.57 10.21 44.57 7.88Q44.57 5.54 45.39 3.77Q46.22 1.99 47.79 1Q49.37 0 51.63 0Q54.25 0 55.95 1.33Q57.64 2.67 58.28 4.92L56.38 5.43Q55.92 3.74 54.73 2.76Q53.55 1.79 51.63 1.79Q49.94 1.79 48.81 2.55Q47.69 3.32 47.12 4.69Q46.55 6.06 46.54 7.88Q46.53 9.68 47.10 11.05Q47.67 12.42 48.80 13.19Q49.94 13.96 51.63 13.96Q53.55 13.96 54.73 12.98Q55.92 12 56.38 10.32L58.28 10.83Q57.64 13.07 55.95 14.41Q54.25 15.75 51.63 15.75M72.46 15.44L70.59 15.44L70.59 0.31L72.46 0.31L72.46 6.98L80.42 6.98L80.42 0.31L82.29 0.31L82.29 15.44L80.42 15.44L80.42 8.76L72.46 8.76" transform="translate(321.21, 120.00)" fill="#0A0A0A"/>
+</svg>

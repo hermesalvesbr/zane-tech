@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ZANE Stamp — Tessera Lock">
+  <title>ZANE Stamp — Tessera Lock</title>
+  <!-- Top row ZA -->
+        <path d="M 10 12 H 50 V 21 L 28 44 H 51 L 46 53 H 10 V 44 L 32 21 H 10 Z" fill="#0C0D0B"/>
+        <path d="M 55 53 L 80 12 H 92 L 114 53 H 102 L 86 24 L 68 53 Z" fill="#0C0D0B"/>
+        <polygon points="86,33 98,53 74,53" fill="#0C0D0B"/>
+           <polygon points="86,39 93,50 79,50" fill="#C8FF00"/>
+        <!-- Bottom row NE -->
+        <path d="M 10 108 V 67 H 22 L 45 96 V 67 H 56 V 108 H 44 L 21 79 V 108 Z" fill="#0C0D0B"/>
+        <path d="M 68 67 H 112 L 106.5 76 H 79 V 83.5 H 104 L 98.5 92.5 H 79 V 99 H 112 L 106.5 108 H 68 Z" fill="#0C0D0B"/>
+</svg>

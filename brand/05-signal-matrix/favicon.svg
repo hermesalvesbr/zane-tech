@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ZANE Favicon — Signal Matrix">
+  <title>ZANE Favicon — Signal Matrix</title>
+  <rect width="120" height="120" rx="24" fill="#12161D"/>
+    <g transform="translate(8, 8) scale(0.8667)">
+      
+        <!-- Z top-left -->
+        <rect x="11.0" y="11.0" width="44.8" height="7.2" rx="2" fill="#F3F5F8"/><rect x="39.2" y="20.4" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><circle cx="33.4" cy="33.4" r="4.1" fill="#E11D48"/><rect x="20.4" y="39.2" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="11.0" y="48.6" width="44.8" height="7.2" rx="2" fill="#F3F5F8"/>
+        <!-- A top-right -->
+        <circle cx="87.4" cy="14.6" r="4.1" fill="#E11D48"/><rect x="74.4" y="20.4" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="93.2" y="20.4" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="65.0" y="29.8" width="7.2" height="26.0" rx="2" fill="#F3F5F8"/><rect x="102.6" y="29.8" width="7.2" height="26.0" rx="2" fill="#F3F5F8"/><rect x="74.4" y="39.2" width="26.0" height="7.2" rx="2" fill="#F3F5F8"/>
+        <!-- N bottom-left -->
+        <rect x="11.0" y="65.0" width="7.2" height="44.8" rx="2" fill="#F3F5F8"/><rect x="20.4" y="74.4" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="29.8" y="83.8" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="39.2" y="93.2" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="48.6" y="65.0" width="7.2" height="44.8" rx="2" fill="#F3F5F8"/>
+        <!-- E bottom-right -->
+        <rect x="65.0" y="65.0" width="44.8" height="7.2" rx="2" fill="#F3F5F8"/><rect x="65.0" y="74.4" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="65.0" y="83.8" width="26.0" height="7.2" rx="2" fill="#F3F5F8"/><circle cx="106.2" cy="87.4" r="4.1" fill="#E11D48"/><rect x="65.0" y="93.2" width="7.2" height="7.2" rx="2" fill="#F3F5F8"/><rect x="65.0" y="102.6" width="44.8" height="7.2" rx="2" fill="#F3F5F8"/>
+      
+    </g>
+</svg>

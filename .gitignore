@@ -1,0 +1,9 @@
+# Private local research materials (WhatsApp voice notes & personal Lattes CV)
+docs/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+node_modules/

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170" role="img" aria-label="ZANE TECH — Tessera Lock">
+  <title>ZANE TECH — Tessera Lock</title>
+  <g transform="translate(24, 18)">
+        
+        <path d="M 14 14 H 82 V 28 L 46 72 H 81 L 72.2 86 H 14 V 72 L 50 28 H 14 Z" fill="#ECEEE8"/>
+        <path d="M 82 86 L 127 14 H 145 L 190 86 H 170 L 136 31.6 L 102 86 Z" fill="#ECEEE8"/>
+        <polygon points="136,55 153,86 119,86" fill="#C8FF00"/>
+        <path d="M 199 86 V 14 H 217 L 257 65 V 14 H 274 V 86 H 256 L 216 35 V 86 Z" fill="#ECEEE8"/>
+        <path d="M 292 14 H 366 L 357.2 28 H 309 V 43 H 352 L 343.2 57 H 309 V 72 H 366 L 357.2 86 H 292 Z" fill="#ECEEE8"/>
+      </g>
+    <line x1="38" y1="127.7" x2="290.8" y2="127.7" stroke="#ECEEE8" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M4.60 15.40L4.60 2.53L0 2.53L0 0L12.19 0L12.19 2.53L7.59 2.53L7.59 15.40L4.60 15.40M22.95 15.40L22.95 0L34.08 0L34.08 2.53L25.94 2.53L25.94 6.42L33.44 6.42L33.44 8.91L25.94 8.91L25.94 12.87L34.08 12.87L34.08 15.40L22.95 15.40M47.59 15.40L45.06 12.87L45.06 2.53L47.59 0L55.11 0L57.60 2.49L57.60 4.84L54.61 4.84L54.61 3.59L53.57 2.55L49.17 2.55L48.05 3.67L48.05 11.73L49.17 12.85L53.57 12.85L54.61 11.81L54.61 10.56L57.60 10.56L57.60 12.91L55.11 15.40L47.59 15.40M68.69 15.40L68.69 0L71.68 0L71.68 6.45L78.19 6.45L78.19 0L81.19 0L81.19 15.40L78.19 15.40L78.19 9L71.68 9L71.68 15.40" transform="translate(308.81, 120.00)" fill="#C8FF00"/>
+</svg>
